@@ -1,3 +1,4 @@
+# One-line entry: an honest warning label for humans.
 # main.py — make.fun entry for "The Most Honest Warning Label for Humans"
 # (competition slug: u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6)
 #
